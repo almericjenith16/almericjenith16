@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:059669,50:0891b2,100:0f172a&height=175&section=header&text=Almeric%20Jenith%20I&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20Enthusiast%20%7C%20CTF%20Competitor%20%7C%20Python%20Security%20Tooling&descAlignY=60&descSize=16" alt="Almeric Jenith I Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:059669,50:0891b2,100:0f172a&height=175&section=header&text=Almeric%20Jenith%20I&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20Enthusiast%20%7C%202x%20CTF%20Winner%20%7C%20Python%20Security%20Tooling&descAlignY=60&descSize=16" alt="Almeric Jenith I Banner" width="100%" />
 </div>
 
 <table align="center">
@@ -11,7 +11,7 @@
       <h3>Hi, I'm Almeric Jenith I</h3>
       <p>
         <strong>B.E. Electronics &amp; Communication Engineering (2028)</strong> at <em>Sri Shakthi Institute of Engineering and Technology</em> (CGPA: 7.6).<br/>
-        Active <strong>Capture The Flag (CTF)</strong> competitor with <strong>2&times; 1st Place finishes</strong> and multiple national finalist placements, focused on <strong>Network Security, Web App Security, and Python Security Tooling</strong>.
+        Active <strong>Capture The Flag (CTF)</strong> competitor &amp; <strong>2x CTF Winner</strong> with multiple national finalist placements, focused on <strong>Network Security, Web App Security, and Python Security Tooling</strong>.
       </p>
       <p>
         <a href="https://almericjenith16.github.io/"><img src="https://img.shields.io/badge/Live_Portfolio-almericjenith16.github.io-10b981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio" /></a>
@@ -26,7 +26,7 @@
 
 ### About & Focus Areas
 - **Target Role:** Cybersecurity Intern (AppSec, Network Security, SOC / Vulnerability Assessment)
-- **Experience:** Database &amp; SQL Intern at **Career Ladder, Sundarapuram** (database design, SQL querying, structured data handling)
+- **Focus:** Network Reconnaissance, Web Vulnerability Analysis, Intrusion &amp; Phishing Detection, Secure Authentication
 - **Location:** Coimbatore, Tamil Nadu, India
 
 ---
@@ -37,7 +37,6 @@
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/SQL-025E8C?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
