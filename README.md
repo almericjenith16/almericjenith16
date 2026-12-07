@@ -1,77 +1,93 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:059669,50:0891b2,100:0f172a&height=175&section=header&text=Almeric%20Jenith%20I&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20Enthusiast%20%7C%202x%20CTF%20Winner%20%7C%20Python%20Security%20Tooling&descAlignY=60&descSize=16" alt="Almeric Jenith I Banner" width="100%" />
+  <a href="https://almericjenith16.github.io/">
+    <img src="./assets/cyber-banner.svg" alt="Almeric Jenith I — Cybersecurity Enthusiast | 2x CTF Winner | Python Security Tooling" width="100%" />
+  </a>
 </div>
+
+<br/>
 
 <table align="center">
   <tr>
-    <td align="center" width="170">
-      <img src="https://almericjenith16.github.io/profile.jpg" alt="Almeric Jenith I" width="140" />
+    <td align="center" width="185">
+      <img src="https://almericjenith16.github.io/profile.jpg" alt="Almeric Jenith I" width="145" />
     </td>
     <td>
-      <h3>Hi, I'm Almeric Jenith I</h3>
+      <h3><code>ALMERIC JENITH I // CYBERSECURITY ENGINEER</code></h3>
       <p>
-        <strong>B.E. Electronics &amp; Communication Engineering (2028)</strong> at <em>Sri Shakthi Institute of Engineering and Technology</em> (CGPA: 7.6).<br/>
+        <strong>B.E. Electronics &amp; Communication Engineering (2028)</strong> at <em>Sri Shakthi Institute of Engineering and Technology</em> (CGPA: <strong>7.6</strong>).<br/>
         Active <strong>Capture The Flag (CTF)</strong> competitor &amp; <strong>2x CTF Winner</strong> with multiple national finalist placements, focused on <strong>Network Security, Web App Security, and Python Security Tooling</strong>.
       </p>
       <p>
-        <a href="https://almericjenith16.github.io/"><img src="https://img.shields.io/badge/Live_Portfolio-almericjenith16.github.io-10b981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio" /></a>
-        <a href="https://www.linkedin.com/in/almeric-jenith-571120389"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-        <a href="mailto:almericjenith@gmail.com"><img src="https://img.shields.io/badge/Email-almericjenith%40gmail.com-0891b2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+        <a href="https://almericjenith16.github.io/"><img src="https://img.shields.io/badge/LIVE_PORTFOLIO-ALMERIC.SEC-FF1E38?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=09090D" alt="Live Portfolio" /></a>
+        <a href="https://www.linkedin.com/in/almeric-jenith-571120389"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-B91C1C?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=09090D" alt="LinkedIn" /></a>
+        <a href="mailto:almericjenith@gmail.com"><img src="https://img.shields.io/badge/COMMS-EMAIL-DC2626?style=for-the-badge&logo=gmail&logoColor=white&labelColor=09090D" alt="Email" /></a>
       </p>
     </td>
   </tr>
 </table>
 
----
-
-### About & Focus Areas
-- **Target Role:** Cybersecurity Intern (AppSec, Network Security, SOC / Vulnerability Assessment)
-- **Focus:** Network Reconnaissance, Web Vulnerability Analysis, Intrusion &amp; Phishing Detection, Secure Authentication
-- **Location:** Coimbatore, Tamil Nadu, India
-
----
-
-### Security Arsenal & Tech Stack
-
-**Languages & Web**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+<p align="center">
+  <img src="./assets/divider-crimson.svg" alt="" width="100%" />
 </p>
 
-**Security Tools & Environments**
-<p>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Nmap-0D9488?style=flat-square" alt="Nmap" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub_Pages-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages" />
+### `01 //` Profile &amp; Focus Areas
+
+```yaml
+role        : Cybersecurity Intern Candidate (AppSec | Network Security | SOC / VAPT)
+focus       : Network Recon, Web Vulnerability Analysis, Intrusion & Phishing Detection
+location    : Coimbatore, Tamil Nadu, India
+portfolio   : https://almericjenith16.github.io/
+```
+
+<p align="center">
+  <img src="./assets/divider-crimson.svg" alt="" width="100%" />
 </p>
 
-**Core Security Domains:** Network Security &bull; Web Application Security &bull; Vulnerability Assessment &bull; Penetration Testing Fundamentals &bull; Intrusion &amp; Log Analysis &bull; Phishing Detection &bull; Packet Analysis &bull; OTP / 2FA &amp; Hashing
+### `02 //` Security Arsenal &amp; Tech Stack
 
----
+**Languages &amp; Web**
+<p>
+  <img src="https://img.shields.io/badge/Python-0B0B0F?style=for-the-badge&logo=python&logoColor=FF1E38" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-0B0B0F?style=for-the-badge&logo=openjdk&logoColor=FF1E38" alt="Java" />
+  <img src="https://img.shields.io/badge/Flask-0B0B0F?style=for-the-badge&logo=flask&logoColor=FF1E38" alt="Flask" />
+  <img src="https://img.shields.io/badge/HTML5-0B0B0F?style=for-the-badge&logo=html5&logoColor=FF1E38" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-0B0B0F?style=for-the-badge&logo=css3&logoColor=FF1E38" alt="CSS3" />
+</p>
 
-### Capture The Flag (CTF) & Leadership Records
+**Security Tools &amp; Environments**
+<p>
+  <img src="https://img.shields.io/badge/Kali_Linux-0B0B0F?style=for-the-badge&logo=kalilinux&logoColor=FF1E38" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/Burp_Suite-0B0B0F?style=for-the-badge&logo=burpsuite&logoColor=FF1E38" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Wireshark-0B0B0F?style=for-the-badge&logo=wireshark&logoColor=FF1E38" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Nmap-RECON-FF1E38?style=for-the-badge&labelColor=0B0B0F" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Git-0B0B0F?style=for-the-badge&logo=git&logoColor=FF1E38" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub_Pages-0B0B0F?style=for-the-badge&logo=github&logoColor=FF1E38" alt="GitHub Pages" />
+</p>
 
-| Placement | Competition / Credential | Notes |
+**Core Domains:** `Network Security` &bull; `Web Application Security` &bull; `Vulnerability Assessment` &bull; `Penetration Testing Fundamentals` &bull; `Intrusion & Log Analysis` &bull; `Phishing Detection` &bull; `Packet Analysis` &bull; `OTP / 2FA & Hashing`
+
+<p align="center">
+  <img src="./assets/divider-crimson.svg" alt="" width="100%" />
+</p>
+
+### `03 //` Capture The Flag (CTF) &amp; Leadership Records
+
+| Rank | Competition / Credential | Notes |
 | :--- | :--- | :--- |
-| **1st Place** | **TomCTF** | Overall 1st Place finish |
-| **1st Place** | **Aura CTF** | 1st Place + Internship Opportunity |
-| **4th Place** | **Dooms CTF** | Top-5 leaderboard finish |
-| **5th Place** | **Axio CTF 2026** | Top-5 overall placement |
-| **Finalist** | **Null Origin CTF** | Selected for finals |
-| **Finalist** | **Lunar CTF, Kerala** | Qualified for finals |
-| **2nd Place** | **Paper Presentation Competition** | KPR College of Engineering (*Topic: Smart Cart*) |
-| **Credential** | **NCC 'C' Certificate** | National Cadet Corps Leadership &amp; Discipline |
+| **`#01 · 1st Place`** | **TomCTF** | Overall 1st Place finish |
+| **`#01 · 1st Place`** | **Aura CTF** | 1st Place + Internship Opportunity |
+| **`#04 · Top 5`** | **Dooms CTF** | Top-5 leaderboard finish |
+| **`#05 · Top 5`** | **Axio CTF 2026** | Top-5 overall placement |
+| **`FINALIST`** | **Null Origin CTF** | Selected for finals |
+| **`FINALIST`** | **Lunar CTF, Kerala** | Qualified for finals |
+| **`#02 · 2nd Place`** | **Paper Presentation Competition** | KPR College of Engineering (*Topic: Smart Cart*) |
+| **`CREDENTIAL`** | **NCC 'C' Certificate** | National Cadet Corps Leadership &amp; Discipline |
 
----
+<p align="center">
+  <img src="./assets/divider-crimson.svg" alt="" width="100%" />
+</p>
 
-### Open-Source Cybersecurity Projects
+### `04 //` Open-Source Cybersecurity Projects (10 Tools)
 
 #### Detection &amp; Analysis
 - **[Phishing URL Detector](https://github.com/almericjenith16/phishing-url-detector)** — Heuristic URL analyzer flagging insecure HTTP schemes, embedded `@` symbols, excessive hyphens, and phishing keywords.
@@ -88,15 +104,30 @@
 #### Network Reconnaissance
 - **[Mini Port Scanner](https://github.com/almericjenith16/mini-port-scanner)** — Python TCP port scanner using `socket.connect_ex` to map open ports across target hosts.
 
----
+<p align="center">
+  <img src="./assets/divider-crimson.svg" alt="" width="100%" />
+</p>
 
-### Certifications &amp; Education
+### `05 //` Certifications &amp; Education
+
 - **Certifications:** Java Programming Completion Certificate (*CSC Academy*) &bull; NCC 'C' Certificate (*National Cadet Corps*)
-- **B.E. ECE** — *Sri Shakthi Institute of Engineering and Technology* (Expected 2028 | CGPA: **7.6**)
+- **B.E. ECE** — *Sri Shakthi Institute of Engineering and Technology* (Expected 2028 &bull; CGPA: **7.6**)
 - **HSC (State Board)** — *SSM Lakshmi Ammal Hr. Sec. School* (**86%**) &bull; **SSLC** (**78%**)
 
----
+<p align="center">
+  <img src="./assets/divider-crimson.svg" alt="" width="100%" />
+</p>
+
+### `06 //` GitHub Activity &amp; Streak
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=almericjenith16&theme=tokyonight&hide_border=true" alt="Almeric Jenith GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=almericjenith16&background=07070A&border=FF1E38&stroke=260B10&ring=FF1E38&fire=FF1E38&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=FF4D5A&sideLabels=CBD5E1&dates=94A3B8&border_radius=8" alt="Almeric Jenith GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://almericjenith16.github.io/">
+    <img src="./assets/footer-cyber.svg" alt="ALMERIC.SEC — Open for Cybersecurity Internships" width="100%" />
+  </a>
 </div>

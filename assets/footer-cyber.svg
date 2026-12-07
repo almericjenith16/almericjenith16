@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84" role="img" aria-label="End of file — Almeric Jenith I Cybersecurity Portfolio">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050507" />
+      <stop offset="50%" stop-color="#13070b" />
+      <stop offset="100%" stop-color="#050507" />
+    </linearGradient>
+    <linearGradient id="topStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff1e38" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ff1e38" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#ff1e38" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="84" rx="10" fill="url(#footBg)" stroke="#ff1e38" stroke-opacity="0.25" />
+  <line x1="60" y1="2" x2="1140" y2="2" stroke="url(#topStroke)" stroke-width="2" />
+  <text x="600" y="36" text-anchor="middle" fill="#ff4d5a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="3">[ EOF // ALMERIC.SEC ]</text>
+  <text x="600" y="60" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.4">APPSEC · NETWORK SECURITY · SOC ANALYSIS · PYTHON SECURITY TOOLING</text>
+</svg>
