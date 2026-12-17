@@ -18,9 +18,9 @@
         Active <strong>Capture The Flag (CTF)</strong> competitor with <strong>1st Place finishes at Aura CTF &amp; TomCTF</strong>, <strong>3rd Place at OXCODE CTF (Naipunniya University)</strong>, and <strong>Black Hat India 2026 Official CTF (#195)</strong> — focused on <strong>VAPT, Penetration Testing, Web Exploitation, and Security Engineering</strong>.
       </p>
       <p>
-        <a href="https://almericjenith16.github.io/"><img src="https://img.shields.io/badge/LIVE_PORTFOLIO-ALMERIC.SEC-E5A93C?style=for-the-badge&logo=googlechrome&logoColor=09090D&labelColor=09090D" alt="Live Portfolio" /></a>
-        <a href="https://www.linkedin.com/in/almeric-jenith-571120389"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-B91C1C?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=09090D" alt="LinkedIn" /></a>
-        <a href="mailto:almericjenith@gmail.com"><img src="https://img.shields.io/badge/COMMS-EMAIL-DC2626?style=for-the-badge&logo=gmail&logoColor=white&labelColor=09090D" alt="Email" /></a>
+        <a href="https://almericjenith16.github.io/"><img src="https://img.shields.io/badge/LIVE_PORTFOLIO-ALMERIC.SEC-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=090506&labelColor=090506" alt="Live Portfolio" /></a>
+        <a href="https://www.linkedin.com/in/almeric-jenith-571120389"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-DC2626?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=090506" alt="LinkedIn" /></a>
+        <a href="mailto:almericjenith@gmail.com"><img src="https://img.shields.io/badge/COMMS-EMAIL-B91C1C?style=for-the-badge&logo=gmail&logoColor=white&labelColor=090506" alt="Email" /></a>
       </p>
     </td>
   </tr>
@@ -77,24 +77,24 @@
 
 **Recon, VAPT &amp; Exploitation Tools**
 <p>
-  <img src="https://img.shields.io/badge/Burp_Suite-0B0B0F?style=for-the-badge&logo=burpsuite&logoColor=E5A93C" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/Metasploit-VAPT-EF4444?style=for-the-badge&labelColor=0B0B0F" alt="Metasploit" />
-  <img src="https://img.shields.io/badge/Nmap-RECON-E5A93C?style=for-the-badge&labelColor=0B0B0F" alt="Nmap" />
-  <img src="https://img.shields.io/badge/Wireshark-0B0B0F?style=for-the-badge&logo=wireshark&logoColor=E5A93C" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Kali_Linux-0B0B0F?style=for-the-badge&logo=kalilinux&logoColor=E5A93C" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Docker-0B0B0F?style=for-the-badge&logo=docker&logoColor=E5A93C" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-0B0B0F?style=for-the-badge&logo=git&logoColor=E5A93C" alt="Git" />
+  <img src="https://img.shields.io/badge/Burp_Suite-090506?style=for-the-badge&logo=burpsuite&logoColor=F59E0B" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Metasploit-VAPT-DC2626?style=for-the-badge&labelColor=090506" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/Nmap-RECON-F59E0B?style=for-the-badge&labelColor=090506" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Wireshark-090506?style=for-the-badge&logo=wireshark&logoColor=F59E0B" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Kali_Linux-090506?style=for-the-badge&logo=kalilinux&logoColor=EF4444" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/Docker-090506?style=for-the-badge&logo=docker&logoColor=F59E0B" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-090506?style=for-the-badge&logo=git&logoColor=EF4444" alt="Git" />
 </p>
 
 **Languages, Frameworks &amp; Vision**
 <p>
-  <img src="https://img.shields.io/badge/Python-0B0B0F?style=for-the-badge&logo=python&logoColor=E5A93C" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-0B0B0F?style=for-the-badge&logo=typescript&logoColor=E5A93C" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Java-0B0B0F?style=for-the-badge&logo=openjdk&logoColor=E5A93C" alt="Java" />
-  <img src="https://img.shields.io/badge/Flask-0B0B0F?style=for-the-badge&logo=flask&logoColor=E5A93C" alt="Flask" />
-  <img src="https://img.shields.io/badge/FastAPI-0B0B0F?style=for-the-badge&logo=fastapi&logoColor=E5A93C" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/React-0B0B0F?style=for-the-badge&logo=react&logoColor=E5A93C" alt="React" />
-  <img src="https://img.shields.io/badge/OpenCV-0B0B0F?style=for-the-badge&logo=opencv&logoColor=E5A93C" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/Python-090506?style=for-the-badge&logo=python&logoColor=F59E0B" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-090506?style=for-the-badge&logo=typescript&logoColor=F59E0B" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Java-090506?style=for-the-badge&logo=openjdk&logoColor=EF4444" alt="Java" />
+  <img src="https://img.shields.io/badge/Flask-090506?style=for-the-badge&logo=flask&logoColor=F59E0B" alt="Flask" />
+  <img src="https://img.shields.io/badge/FastAPI-090506?style=for-the-badge&logo=fastapi&logoColor=F59E0B" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/React-090506?style=for-the-badge&logo=react&logoColor=EF4444" alt="React" />
+  <img src="https://img.shields.io/badge/OpenCV-090506?style=for-the-badge&logo=opencv&logoColor=F59E0B" alt="OpenCV" />
 </p>
 
 **Core Domains:** `Penetration Testing` &bull; `Vulnerability Assessment (VAPT)` &bull; `Web App Exploitation` &bull; `Network Reconnaissance` &bull; `Auth &amp; Session Auditing` &bull; `GRC &amp; Risk Assessment` &bull; `CTF Problem Solving`
@@ -136,7 +136,7 @@
 ### `06 //` GitHub Activity &amp; Streak
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=almericjenith16&background=07070A&border=E5A93C&stroke=261B0B&ring=E5A93C&fire=EF4444&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=E5A93C&sideLabels=CBD5E1&dates=94A3B8&border_radius=8" alt="Almeric Jenith GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=almericjenith16&background=070405&border=DC2626&stroke=240B0E&ring=F59E0B&fire=EF4444&currStreakNum=FEF3C7&sideNums=F8FAFC&currStreakLabel=F59E0B&sideLabels=E5E7EB&dates=9CA3AF&border_radius=8" alt="Almeric Jenith GitHub Streak" />
 </div>
 
 <br/>

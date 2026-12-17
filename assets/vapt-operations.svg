@@ -1,20 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 208" width="1200" height="208" role="img" aria-label="Offensive Security and VAPT Operations Methodology">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 216" width="1200" height="216" role="img" aria-label="Offensive Security and VAPT Operations Methodology">
   <defs>
     <linearGradient id="pgBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#07080d" />
-      <stop offset="50%" stop-color="#0e1118" />
-      <stop offset="100%" stop-color="#08090e" />
+      <stop offset="0%" stop-color="#090405" />
+      <stop offset="52%" stop-color="#14080a" />
+      <stop offset="100%" stop-color="#090405" />
     </linearGradient>
     <linearGradient id="pgRule" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#e5a93c" stop-opacity="0.9" />
-      <stop offset="55%" stop-color="#ef4444" stop-opacity="0.9" />
-      <stop offset="100%" stop-color="#e5a93c" stop-opacity="0.1" />
+      <stop offset="0%" stop-color="#dc2626" stop-opacity="0.95" />
+      <stop offset="52%" stop-color="#f59e0b" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#dc2626" stop-opacity="0.15" />
     </linearGradient>
+    <pattern id="opWeave" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M 0 10 L 10 0" stroke="#f59e0b" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
     <filter id="pgGrain" x="0%" y="0%" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" stitchTiles="stitch" result="n" />
+      <feTurbulence type="fractalNoise" baseFrequency="0.84" numOctaves="2" stitchTiles="stitch" result="n" />
       <feColorMatrix type="saturate" values="0" in="n" result="g" />
       <feComponentTransfer in="g" result="a">
-        <feFuncA type="linear" slope="0.045" />
+        <feFuncA type="linear" slope="0.055" />
       </feComponentTransfer>
       <feBlend in="SourceGraphic" in2="a" mode="screen" />
     </filter>
@@ -25,43 +28,44 @@
   </defs>
 
   <g filter="url(#pgGrain)">
-    <rect width="1200" height="208" rx="12" fill="url(#pgBg)" stroke="#e5a93c" stroke-opacity="0.38" />
+    <rect width="1200" height="216" rx="12" fill="url(#pgBg)" stroke="#f59e0b" stroke-opacity="0.34" />
+    <rect width="1200" height="216" rx="12" fill="url(#opWeave)" />
   </g>
   <rect x="0" y="0" width="1200" height="3" rx="2" fill="url(#pgRule)" />
 
-  <text x="28" y="34" fill="#e5a93c" font-size="11" font-weight="700" letter-spacing="2" class="mono">OPERATIONAL METHODOLOGY // VAPT &amp; PENETRATION TESTING</text>
-  <text x="1172" y="34" text-anchor="end" fill="#ef4444" font-size="11" font-weight="700" letter-spacing="1.6" class="mono">BURP SUITE • METASPLOIT • NMAP • WIRESHARK</text>
+  <text x="28" y="36" fill="#fbbf24" font-size="11" font-weight="700" letter-spacing="2" class="mono">OPERATIONAL METHODOLOGY // VAPT &amp; PENETRATION TESTING</text>
+  <text x="1172" y="36" text-anchor="end" fill="#ef4444" font-size="11" font-weight="700" letter-spacing="1.6" class="mono">BURP SUITE • METASPLOIT • NMAP • WIRESHARK</text>
 
-  <text x="28" y="68" fill="#f9fafb" font-size="24" font-weight="800" class="sans">Red Team Recon, Web Exploitation &amp; Creative Tech</text>
-  <text x="28" y="92" fill="#9ca3af" font-size="13" class="sans">Hands-on VAPT Training (Alfrah Cognix Innovations) + 10 Python Security Tools + StarkEarth (3D Gesture TypeScript)</text>
+  <text x="28" y="70" fill="#fffbeb" font-size="24" font-weight="800" class="sans">Red Team Recon, Web Exploitation &amp; Creative Tech</text>
+  <text x="28" y="95" fill="#b5a7a3" font-size="13" class="sans">Hands-on VAPT Training (Alfrah Cognix Innovations) + 10 Python Security Tools + StarkEarth (3D Gesture TypeScript)</text>
 
-  <g transform="translate(28, 114)" class="mono">
-    <rect x="0" y="0" width="210" height="68" rx="8" fill="#10131b" stroke="#e5a93c" stroke-opacity="0.55" />
-    <text x="14" y="24" fill="#e5a93c" font-size="10.5" font-weight="700">01 // RECON</text>
-    <text x="14" y="45" fill="#e5e7eb" font-size="11.5">Nmap &amp; TCP Port Scan</text>
+  <g transform="translate(28, 118)" class="mono">
+    <rect x="0" y="0" width="210" height="72" rx="8" fill="#170b0d" stroke="#f59e0b" stroke-opacity="0.58" />
+    <text x="14" y="26" fill="#fbbf24" font-size="10.5" font-weight="700">01 // RECON</text>
+    <text x="14" y="48" fill="#fffbeb" font-size="11.5">Nmap &amp; TCP Port Scan</text>
 
-    <line x1="212" y1="34" x2="232" y2="34" stroke="#e5a93c" stroke-width="1.6" />
+    <line x1="212" y1="36" x2="232" y2="36" stroke="#f59e0b" stroke-width="1.8" />
 
-    <rect x="234" y="0" width="210" height="68" rx="8" fill="#10131b" stroke="#e5a93c" stroke-opacity="0.45" />
-    <text x="248" y="24" fill="#e5a93c" font-size="10.5" font-weight="700">02 // INTERCEPT</text>
-    <text x="248" y="45" fill="#e5e7eb" font-size="11.5">Burp Suite &amp; Web Audit</text>
+    <rect x="234" y="0" width="210" height="72" rx="8" fill="#170b0d" stroke="#fb923c" stroke-opacity="0.52" />
+    <text x="248" y="26" fill="#fb923c" font-size="10.5" font-weight="700">02 // INTERCEPT</text>
+    <text x="248" y="48" fill="#fffbeb" font-size="11.5">Burp Suite &amp; Web Audit</text>
 
-    <line x1="446" y1="34" x2="466" y2="34" stroke="#e5a93c" stroke-width="1.6" />
+    <line x1="446" y1="36" x2="466" y2="36" stroke="#ef4444" stroke-width="1.8" />
 
-    <rect x="468" y="0" width="210" height="68" rx="8" fill="#10131b" stroke="#ef4444" stroke-opacity="0.55" />
-    <text x="482" y="24" fill="#fb7185" font-size="10.5" font-weight="700">03 // EXPLOIT</text>
-    <text x="482" y="45" fill="#e5e7eb" font-size="11.5">Metasploit &amp; Kali Labs</text>
+    <rect x="468" y="0" width="210" height="72" rx="8" fill="#170b0d" stroke="#ef4444" stroke-opacity="0.62" />
+    <text x="482" y="26" fill="#ef4444" font-size="10.5" font-weight="700">03 // EXPLOIT</text>
+    <text x="482" y="48" fill="#fffbeb" font-size="11.5">Metasploit &amp; Kali Labs</text>
 
-    <line x1="680" y1="34" x2="700" y2="34" stroke="#ef4444" stroke-width="1.6" />
+    <line x1="680" y1="36" x2="700" y2="36" stroke="#ef4444" stroke-width="1.8" />
 
-    <rect x="702" y="0" width="210" height="68" rx="8" fill="#10131b" stroke="#ef4444" stroke-opacity="0.6" />
-    <text x="716" y="24" fill="#ef4444" font-size="10.5" font-weight="700">04 // INSPECT</text>
-    <text x="716" y="45" fill="#e5e7eb" font-size="11.5">Wireshark &amp; Auth Crypto</text>
+    <rect x="702" y="0" width="210" height="72" rx="8" fill="#170b0d" stroke="#dc2626" stroke-opacity="0.62" />
+    <text x="716" y="26" fill="#fca5a5" font-size="10.5" font-weight="700">04 // INSPECT</text>
+    <text x="716" y="48" fill="#fffbeb" font-size="11.5">Wireshark &amp; Auth Crypto</text>
 
-    <line x1="914" y1="34" x2="934" y2="34" stroke="#e5a93c" stroke-width="1.6" />
+    <line x1="914" y1="36" x2="934" y2="36" stroke="#f59e0b" stroke-width="1.8" />
 
-    <rect x="936" y="0" width="208" height="68" rx="8" fill="#10131b" stroke="#10b981" stroke-opacity="0.55" />
-    <text x="950" y="24" fill="#34d399" font-size="10.5" font-weight="700">05 // BUILD</text>
-    <text x="950" y="45" fill="#e5e7eb" font-size="11.5">StarkEarth &amp; OpenCV</text>
+    <rect x="936" y="0" width="208" height="72" rx="8" fill="#170b0d" stroke="#fbbf24" stroke-opacity="0.62" />
+    <text x="950" y="26" fill="#fde68a" font-size="10.5" font-weight="700">05 // BUILD</text>
+    <text x="950" y="48" fill="#fffbeb" font-size="11.5">StarkEarth &amp; OpenCV</text>
   </g>
 </svg>

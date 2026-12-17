@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="1200" height="24" role="presentation" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="presentation" aria-hidden="true">
   <defs>
     <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#e5a93c" stop-opacity="0" />
-      <stop offset="25%" stop-color="#e5a93c" stop-opacity="0.65" />
-      <stop offset="50%" stop-color="#ef4444" stop-opacity="0.95" />
-      <stop offset="75%" stop-color="#e5a93c" stop-opacity="0.65" />
-      <stop offset="100%" stop-color="#e5a93c" stop-opacity="0" />
+      <stop offset="0%" stop-color="#dc2626" stop-opacity="0" />
+      <stop offset="25%" stop-color="#dc2626" stop-opacity="0.72" />
+      <stop offset="50%" stop-color="#f59e0b" stop-opacity="1" />
+      <stop offset="75%" stop-color="#dc2626" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#dc2626" stop-opacity="0" />
     </linearGradient>
   </defs>
-  <line x1="20" y1="12" x2="1180" y2="12" stroke="url(#divGrad)" stroke-width="1.4" />
-  <polygon points="600,4 612,12 600,20 588,12" fill="#06070a" stroke="#e5a93c" stroke-width="1.5" />
-  <circle cx="600" cy="12" r="2.5" fill="#ef4444" />
-  <rect x="532" y="10" width="24" height="4" rx="1" fill="#e5a93c" fill-opacity="0.5" />
-  <rect x="644" y="10" width="24" height="4" rx="1" fill="#ef4444" fill-opacity="0.5" />
+  <line x1="20" y1="14" x2="1180" y2="14" stroke="url(#divGrad)" stroke-width="1.5" />
+  <polygon points="600,4 614,14 600,24 586,14" fill="#050304" stroke="#f59e0b" stroke-width="1.6" />
+  <circle cx="600" cy="14" r="2.8" fill="#ef4444" />
+  <rect x="528" y="12" width="26" height="4" rx="1" fill="#dc2626" fill-opacity="0.65" />
+  <rect x="646" y="12" width="26" height="4" rx="1" fill="#f59e0b" fill-opacity="0.65" />
 </svg>
