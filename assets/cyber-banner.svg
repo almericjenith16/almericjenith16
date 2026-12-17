@@ -1,30 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Almeric Jenith I — Cybersecurity Enthusiast, 2x CTF Winner, Python Security Tooling">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Almeric Jenith I — Cybersecurity, VAPT &amp; GRC Analyst | 3x CTF Podiums | PhantomGuard AI">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#07070b" />
-      <stop offset="55%" stop-color="#0d080c" />
-      <stop offset="100%" stop-color="#050507" />
+    <linearGradient id="cinemaBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040407" />
+      <stop offset="48%" stop-color="#0c060b" />
+      <stop offset="100%" stop-color="#05060a" />
     </linearGradient>
-    <radialGradient id="crimsonGlow" cx="78%" cy="32%" r="55%">
-      <stop offset="0%" stop-color="#ff1e38" stop-opacity="0.26" />
-      <stop offset="50%" stop-color="#990f24" stop-opacity="0.09" />
-      <stop offset="100%" stop-color="#050507" stop-opacity="0" />
+    <radialGradient id="crimsonSpot" cx="76%" cy="38%" r="54%">
+      <stop offset="0%" stop-color="#ff1e38" stop-opacity="0.32" />
+      <stop offset="42%" stop-color="#990f24" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#040407" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="leftGlow" cx="15%" cy="80%" r="45%">
-      <stop offset="0%" stop-color="#dc2626" stop-opacity="0.16" />
-      <stop offset="100%" stop-color="#050507" stop-opacity="0" />
+    <radialGradient id="amberRim" cx="14%" cy="82%" r="48%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.15" />
+      <stop offset="50%" stop-color="#dc2626" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#040407" stop-opacity="0" />
     </radialGradient>
-    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ff1e38" stop-opacity="0" />
-      <stop offset="25%" stop-color="#ff1e38" stop-opacity="0.9" />
-      <stop offset="75%" stop-color="#ff4d5a" stop-opacity="0.9" />
+      <stop offset="22%" stop-color="#ff1e38" stop-opacity="0.95" />
+      <stop offset="55%" stop-color="#fb7185" stop-opacity="1" />
+      <stop offset="82%" stop-color="#f97316" stop-opacity="0.8" />
       <stop offset="100%" stop-color="#ff1e38" stop-opacity="0" />
     </linearGradient>
-    <pattern id="cyberGrid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ff1e38" stroke-opacity="0.08" stroke-width="1" />
+    <linearGradient id="titleMetal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="68%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#fda4af" />
+    </linearGradient>
+    <pattern id="perspGrid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#ff1e38" stroke-opacity="0.07" stroke-width="1" />
     </pattern>
-    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="3" result="blur" />
+    <pattern id="filmScan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#ffffff" stroke-opacity="0.025" stroke-width="1" />
+    </pattern>
+    <filter id="neonGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.6" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />
         <feMergeNode in="SourceGraphic" />
@@ -33,82 +43,109 @@
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
       .disp { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; }
-      @keyframes pulse {
+      @keyframes pulseDot {
         0%, 100% { opacity: 1; }
-        50% { opacity: 0.35; }
+        50% { opacity: 0.3; }
       }
-      @keyframes scan {
+      @keyframes scanSweep {
         0% { transform: translateY(0); opacity: 0; }
-        15% { opacity: 0.35; }
-        85% { opacity: 0.35; }
-        100% { transform: translateY(230px); opacity: 0; }
+        12% { opacity: 0.42; }
+        88% { opacity: 0.42; }
+        100% { transform: translateY(270px); opacity: 0; }
       }
-      .dot-pulse { animation: pulse 3s ease-in-out infinite; }
-      .scanline { animation: scan 6s linear infinite; }
+      @keyframes orbitSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes orbitRev {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      .dot-live { animation: pulseDot 2.4s ease-in-out infinite; }
+      .scan-beam { animation: scanSweep 6.5s linear infinite; }
+      .ring-cw { animation: orbitSlow 22s linear infinite; }
+      .ring-ccw { animation: orbitRev 16s linear infinite; }
       @media (prefers-reduced-motion: reduce) {
-        .dot-pulse, .scanline { animation: none; }
+        .dot-live, .scan-beam, .ring-cw, .ring-ccw { animation: none; }
       }
     </style>
   </defs>
 
-  <!-- Base Void -->
-  <rect width="1200" height="280" rx="14" fill="url(#bgGrad)" />
-  <rect width="1200" height="280" rx="14" fill="url(#cyberGrid)" />
-  <rect width="1200" height="280" rx="14" fill="url(#crimsonGlow)" />
-  <rect width="1200" height="280" rx="14" fill="url(#leftGlow)" />
+  <!-- Cinematic Widescreen Canvas -->
+  <rect width="1200" height="340" rx="16" fill="url(#cinemaBg)" />
+  <rect width="1200" height="340" rx="16" fill="url(#perspGrid)" />
+  <rect width="1200" height="340" rx="16" fill="url(#crimsonSpot)" />
+  <rect width="1200" height="340" rx="16" fill="url(#amberRim)" />
+  <rect width="1200" height="340" rx="16" fill="url(#filmScan)" />
 
-  <!-- Subtle Animated Scan Beam -->
-  <rect class="scanline" x="24" y="20" width="1152" height="2" fill="url(#accentLine)" opacity="0.25" />
+  <!-- Top & Bottom Letterbox Cinema Bars -->
+  <rect x="0" y="0" width="1200" height="28" rx="16" fill="#020204" fill-opacity="0.88" />
+  <rect x="0" y="14" width="1200" height="14" fill="#020204" fill-opacity="0.88" />
+  <rect x="0" y="312" width="1200" height="28" rx="16" fill="#020204" fill-opacity="0.88" />
+  <rect x="0" y="312" width="1200" height="14" fill="#020204" fill-opacity="0.88" />
 
-  <!-- Outer Frame -->
-  <rect x="12" y="12" width="1176" height="256" rx="10" fill="none" stroke="#ff1e38" stroke-opacity="0.25" stroke-width="1" />
+  <text x="28" y="18" fill="#94a3b8" font-size="10" letter-spacing="2.4" class="mono">REC // 24FPS // CYBER-NOIR PORTFOLIO</text>
+  <text x="1172" y="18" text-anchor="end" fill="#fb7185" font-size="10" letter-spacing="2.2" class="mono">BLACK HAT INDIA #195  •  3x CTF PODIUMS</text>
+  <text x="28" y="330" fill="#64748b" font-size="10" letter-spacing="2.2" class="mono">COIMBATORE, IN  •  B.E. ECE 2028 (7.6 CGPA)</text>
+  <text x="1172" y="330" text-anchor="end" fill="#94a3b8" font-size="10" letter-spacing="2" class="mono">ALMERICJENITH16.GITHUB.IO</text>
 
-  <!-- HUD Corner Brackets -->
-  <path d="M 12 42 L 12 12 L 42 12" fill="none" stroke="#ff1e38" stroke-width="2.5" filter="url(#glow)" />
-  <path d="M 1158 12 L 1188 12 L 1188 42" fill="none" stroke="#ff1e38" stroke-width="2.5" filter="url(#glow)" />
-  <path d="M 12 238 L 12 268 L 42 268" fill="none" stroke="#ff1e38" stroke-width="2.5" filter="url(#glow)" />
-  <path d="M 1158 268 L 1188 268 L 1188 238" fill="none" stroke="#ff1e38" stroke-width="2.5" filter="url(#glow)" />
+  <!-- Animated Scan Beam -->
+  <rect class="scan-beam" x="20" y="34" width="1160" height="2" fill="url(#beamGrad)" opacity="0.3" />
 
-  <!-- Decorative Right Cyber Radar / Hex Node -->
-  <g transform="translate(1035, 140)" opacity="0.72">
-    <circle cx="0" cy="0" r="82" fill="none" stroke="#ff1e38" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="6 6" />
-    <circle cx="0" cy="0" r="58" fill="none" stroke="#ff1e38" stroke-opacity="0.4" stroke-width="1.2" />
-    <circle cx="0" cy="0" r="32" fill="#ff1e38" fill-opacity="0.08" stroke="#ff4d5a" stroke-opacity="0.6" stroke-width="1.2" />
-    <polygon points="0,-46 40,-23 40,23 0,46 -40,23 -40,-23" fill="none" stroke="#ff1e38" stroke-opacity="0.45" stroke-width="1.4" />
-    <line x1="-92" y1="0" x2="-66" y2="0" stroke="#ff1e38" stroke-opacity="0.55" stroke-width="1.5" />
-    <line x1="66" y1="0" x2="92" y2="0" stroke="#ff1e38" stroke-opacity="0.55" stroke-width="1.5" />
-    <line x1="0" y1="-92" x2="0" y2="-66" stroke="#ff1e38" stroke-opacity="0.55" stroke-width="1.5" />
-    <line x1="0" y1="66" x2="0" y2="92" stroke="#ff1e38" stroke-opacity="0.55" stroke-width="1.5" />
-    <text x="0" y="5" text-anchor="middle" fill="#ff4d5a" font-size="13" font-weight="700" letter-spacing="2" class="mono">SEC</text>
+  <!-- HUD Frame & Corner Brackets -->
+  <rect x="14" y="34" width="1172" height="272" rx="10" fill="none" stroke="#ff1e38" stroke-opacity="0.22" stroke-width="1" />
+  <path d="M 14 66 L 14 34 L 48 34" fill="none" stroke="#ff1e38" stroke-width="2.5" filter="url(#neonGlow)" />
+  <path d="M 1152 34 L 1186 34 L 1186 66" fill="none" stroke="#ff1e38" stroke-width="2.5" filter="url(#neonGlow)" />
+  <path d="M 14 274 L 14 306 L 48 306" fill="none" stroke="#ff1e38" stroke-width="2.5" filter="url(#neonGlow)" />
+  <path d="M 1152 306 L 1186 306 L 1186 274" fill="none" stroke="#ff1e38" stroke-width="2.5" filter="url(#neonGlow)" />
+
+  <!-- Animated Cyber Targeting Radar (Right) -->
+  <g transform="translate(1018, 170)">
+    <circle cx="0" cy="0" r="102" fill="none" stroke="#ff1e38" stroke-opacity="0.16" stroke-width="1" />
+    <g class="ring-cw">
+      <circle cx="0" cy="0" r="90" fill="none" stroke="#ff1e38" stroke-opacity="0.38" stroke-width="1.4" stroke-dasharray="18 10 4 10" />
+      <circle cx="0" cy="-90" r="3" fill="#fb7185" />
+    </g>
+    <g class="ring-ccw">
+      <circle cx="0" cy="0" r="68" fill="none" stroke="#f97316" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="8 8" />
+      <polygon points="0,-54 47,-27 47,27 0,54 -47,27 -47,-27" fill="none" stroke="#ff1e38" stroke-opacity="0.48" stroke-width="1.3" />
+    </g>
+    <circle cx="0" cy="0" r="34" fill="#ff1e38" fill-opacity="0.1" stroke="#fb7185" stroke-opacity="0.72" stroke-width="1.4" />
+    <line x1="-112" y1="0" x2="-76" y2="0" stroke="#ff1e38" stroke-opacity="0.55" stroke-width="1.5" />
+    <line x1="76" y1="0" x2="112" y2="0" stroke="#ff1e38" stroke-opacity="0.55" stroke-width="1.5" />
+    <line x1="0" y1="-112" x2="0" y2="-76" stroke="#ff1e38" stroke-opacity="0.55" stroke-width="1.5" />
+    <line x1="0" y1="76" x2="0" y2="112" stroke="#ff1e38" stroke-opacity="0.55" stroke-width="1.5" />
+    <text x="0" y="-2" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700" letter-spacing="2" class="mono">SEC</text>
+    <text x="0" y="14" text-anchor="middle" fill="#fb7185" font-size="9" font-weight="600" letter-spacing="1.6" class="mono">OPS</text>
   </g>
 
-  <!-- Top Telemetry Bar -->
-  <g transform="translate(54, 48)">
-    <circle class="dot-pulse" cx="6" cy="-4" r="4.5" fill="#ff1e38" filter="url(#glow)" />
-    <text x="20" y="0" fill="#ff4d5a" font-size="12" font-weight="700" letter-spacing="2.2" class="mono">ALMERIC.SEC // CYBERSECURITY PORTFOLIO // COIMBATORE, IN</text>
+  <!-- Live Telemetry Eyebrow -->
+  <g transform="translate(52, 74)">
+    <circle class="dot-live" cx="6" cy="-4" r="4.5" fill="#ff1e38" filter="url(#neonGlow)" />
+    <text x="20" y="0" fill="#fb7185" font-size="12" font-weight="700" letter-spacing="2.4" class="mono">ALMERIC.SEC  //  OFFENSIVE &amp; DEFENSIVE CYBERSECURITY</text>
   </g>
 
-  <!-- Main Name Title -->
-  <text x="54" y="132" fill="#f8fafc" font-size="56" font-weight="800" letter-spacing="2" class="disp">ALMERIC JENITH I</text>
-  <rect x="54" y="148" width="420" height="3" rx="1.5" fill="url(#accentLine)" />
+  <!-- Hero Title -->
+  <text x="52" y="146" fill="url(#titleMetal)" font-size="58" font-weight="800" letter-spacing="2.2" class="disp">ALMERIC JENITH I</text>
+  <rect x="52" y="162" width="520" height="3.5" rx="2" fill="url(#beamGrad)" filter="url(#neonGlow)" />
 
   <!-- Subtitle -->
-  <text x="54" y="184" fill="#e2e8f0" font-size="17" font-weight="600" letter-spacing="1.4" class="mono">
-    CYBERSECURITY ENTHUSIAST <tspan fill="#ff1e38">//</tspan> 2x CTF WINNER <tspan fill="#ff1e38">//</tspan> PYTHON SECURITY TOOLING
+  <text x="52" y="198" fill="#e2e8f0" font-size="16" font-weight="600" letter-spacing="1.3" class="mono">
+    VAPT &amp; GRC ANALYST INTERN <tspan fill="#ff1e38">//</tspan> PHANTOMGUARD AI <tspan fill="#ff1e38">//</tspan> 3x CTF PODIUMS
   </text>
 
-  <!-- Bottom Tactical Pills -->
-  <g transform="translate(54, 212)" class="mono" font-size="12" font-weight="600">
-    <rect x="0" y="0" width="166" height="28" rx="4" fill="#14090d" stroke="#ff1e38" stroke-opacity="0.55" />
-    <text x="83" y="18" text-anchor="middle" fill="#fca5a5">APPSEC &amp; NETSEC</text>
+  <!-- Capability Badges -->
+  <g transform="translate(52, 224)" class="mono" font-size="11.5" font-weight="700">
+    <rect x="0" y="0" width="168" height="30" rx="5" fill="#13080d" stroke="#ff1e38" stroke-opacity="0.58" />
+    <text x="84" y="19" text-anchor="middle" fill="#fecdd3">1st AURA &amp; TOMCTF</text>
 
-    <rect x="180" y="0" width="182" height="28" rx="4" fill="#14090d" stroke="#ff1e38" stroke-opacity="0.55" />
-    <text x="271" y="18" text-anchor="middle" fill="#fca5a5">B.E. ECE '28 (7.6)</text>
+    <rect x="180" y="0" width="218" height="30" rx="5" fill="#160c07" stroke="#f97316" stroke-opacity="0.72" />
+    <text x="289" y="19" text-anchor="middle" fill="#fed7aa">3rd OXCODE CTF • NAIPUNNIYA</text>
 
-    <rect x="376" y="0" width="210" height="28" rx="4" fill="#14090d" stroke="#ff1e38" stroke-opacity="0.55" />
-    <text x="481" y="18" text-anchor="middle" fill="#fca5a5">10 OPEN-SOURCE TOOLS</text>
+    <rect x="410" y="0" width="194" height="30" rx="5" fill="#13080d" stroke="#ff1e38" stroke-opacity="0.58" />
+    <text x="507" y="19" text-anchor="middle" fill="#fecdd3">SOC • VAPT • PYTHON/AI</text>
 
-    <rect x="600" y="0" width="210" height="28" rx="4" fill="#ff1e38" fill-opacity="0.16" stroke="#ff1e38" />
-    <text x="705" y="18" text-anchor="middle" fill="#ffffff">OPEN FOR INTERNSHIPS</text>
+    <rect x="616" y="0" width="206" height="30" rx="5" fill="#ff1e38" fill-opacity="0.2" stroke="#ff1e38" filter="url(#neonGlow)" />
+    <text x="719" y="19" text-anchor="middle" fill="#ffffff">OPEN FOR INTERNSHIPS</text>
   </g>
 </svg>
