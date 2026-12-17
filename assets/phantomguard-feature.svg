@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 208" width="1200" height="208" role="img" aria-label="PhantomGuard CyberSentinel AI — 5-Agent Autonomous Defense Pipeline">
+  <defs>
+    <linearGradient id="pgBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080d" />
+      <stop offset="50%" stop-color="#0e1118" />
+      <stop offset="100%" stop-color="#08090e" />
+    </linearGradient>
+    <linearGradient id="pgRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e5a93c" stop-opacity="0.9" />
+      <stop offset="55%" stop-color="#ef4444" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#e5a93c" stop-opacity="0.1" />
+    </linearGradient>
+    <filter id="pgGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" stitchTiles="stitch" result="n" />
+      <feColorMatrix type="saturate" values="0" in="n" result="g" />
+      <feComponentTransfer in="g" result="a">
+        <feFuncA type="linear" slope="0.045" />
+      </feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="a" mode="screen" />
+    </filter>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; }
+    </style>
+  </defs>
+
+  <g filter="url(#pgGrain)">
+    <rect width="1200" height="208" rx="12" fill="url(#pgBg)" stroke="#e5a93c" stroke-opacity="0.38" />
+  </g>
+  <rect x="0" y="0" width="1200" height="3" rx="2" fill="url(#pgRule)" />
+
+  <text x="28" y="34" fill="#e5a93c" font-size="11" font-weight="700" letter-spacing="2" class="mono">FLAGSHIP BUILD // AUTONOMOUS SOC &amp; GRC ARCHITECTURE</text>
+  <text x="1172" y="34" text-anchor="end" fill="#ef4444" font-size="11" font-weight="700" letter-spacing="1.6" class="mono">FASTAPI • REACT • PYTORCH • MITRE ATT&amp;CK</text>
+
+  <text x="28" y="68" fill="#f9fafb" font-size="24" font-weight="800" class="sans">PhantomGuard (CyberSentinel AI)</text>
+  <text x="28" y="92" fill="#9ca3af" font-size="13" class="sans">5-Agent Autonomous Cyber Defense Pipeline • Hybrid Isolation Forest / Random Forest / PyTorch Autoencoder • Entropy Ransomware Containment</text>
+
+  <!-- 5-Agent Pipeline Nodes -->
+  <g transform="translate(28, 114)" class="mono">
+    <rect x="0" y="0" width="210" height="68" rx="8" fill="#10131b" stroke="#e5a93c" stroke-opacity="0.55" />
+    <text x="14" y="24" fill="#e5a93c" font-size="10.5" font-weight="700">01 // SENTINEL</text>
+    <text x="14" y="45" fill="#e5e7eb" font-size="11.5">Telemetry &amp; FIM Ingest</text>
+
+    <line x1="212" y1="34" x2="232" y2="34" stroke="#e5a93c" stroke-width="1.6" />
+
+    <rect x="234" y="0" width="210" height="68" rx="8" fill="#10131b" stroke="#e5a93c" stroke-opacity="0.45" />
+    <text x="248" y="24" fill="#e5a93c" font-size="10.5" font-weight="700">02 // HUNTER</text>
+    <text x="248" y="45" fill="#e5e7eb" font-size="11.5">ML + PyTorch Anomaly</text>
+
+    <line x1="446" y1="34" x2="466" y2="34" stroke="#e5a93c" stroke-width="1.6" />
+
+    <rect x="468" y="0" width="210" height="68" rx="8" fill="#10131b" stroke="#ef4444" stroke-opacity="0.5" />
+    <text x="482" y="24" fill="#fb7185" font-size="10.5" font-weight="700">03 // INVESTIGATOR</text>
+    <text x="482" y="45" fill="#e5e7eb" font-size="11.5">MITRE ATT&amp;CK Triage</text>
+
+    <line x1="680" y1="34" x2="700" y2="34" stroke="#ef4444" stroke-width="1.6" />
+
+    <rect x="702" y="0" width="210" height="68" rx="8" fill="#10131b" stroke="#ef4444" stroke-opacity="0.6" />
+    <text x="716" y="24" fill="#ef4444" font-size="10.5" font-weight="700">04 // DEFENDER</text>
+    <text x="716" y="45" fill="#e5e7eb" font-size="11.5">Honeypot &amp; Quarantine</text>
+
+    <line x1="914" y1="34" x2="934" y2="34" stroke="#e5a93c" stroke-width="1.6" />
+
+    <rect x="936" y="0" width="208" height="68" rx="8" fill="#10131b" stroke="#10b981" stroke-opacity="0.55" />
+    <text x="950" y="24" fill="#34d399" font-size="10.5" font-weight="700">05 // REPORTER</text>
+    <text x="950" y="45" fill="#e5e7eb" font-size="11.5">SHA-256 Chain &amp; GRC</text>
+  </g>
+</svg>

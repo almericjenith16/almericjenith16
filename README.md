@@ -38,6 +38,14 @@
 
 ### `01 //` Flagship Platform — PhantomGuard (CyberSentinel AI)
 
+<div align="center">
+  <a href="https://github.com/almericjenith16/PhantomGuard">
+    <img src="./assets/phantomguard-feature.svg" alt="PhantomGuard CyberSentinel AI — 5-Agent Autonomous Cyber Defense Pipeline" width="100%" />
+  </a>
+</div>
+
+<br/>
+
 > **Autonomous 5-Agent Cyber Defense, SOC &amp; GRC Platform** — [`github.com/almericjenith16/PhantomGuard`](https://github.com/almericjenith16/PhantomGuard)
 
 - **5-Agent Autonomous Defense Pipeline:** `Sentinel` &rarr; `Hunter` &rarr; `Investigator` &rarr; `Defender` &rarr; `Reporter` for real-time telemetry ingestion, anomaly scoring, and incident reporting.
