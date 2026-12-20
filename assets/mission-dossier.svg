@@ -79,7 +79,7 @@
   <line x1="614" y1="38" x2="1200" y2="38" stroke="#dc2626" stroke-opacity="0.4" />
   <text x="636" y="23" fill="#fbbf24" font-size="11" font-weight="700" letter-spacing="1.8" class="mono">CTF_LEADERBOARD // VERIFIED PLACEMENTS</text>
 
-  <g transform="translate(636, 58)">
+  <g transform="translate(636, 66)">
     <rect x="0" y="0" width="80" height="22" rx="4" fill="#f59e0b" fill-opacity="0.18" stroke="#fbbf24" stroke-opacity="0.7" />
     <text x="40" y="15" text-anchor="middle" fill="#fde68a" font-size="10.2" font-weight="700" class="mono">1ST PLACE</text>
     <text x="94" y="15" fill="#fffbeb" font-size="13" font-weight="700" class="sans">Aura CTF (Mahendra College)</text>
@@ -88,16 +88,7 @@
     <rect x="0" y="27" width="540" height="4" rx="2" fill="url(#goldBar)" />
   </g>
 
-  <g transform="translate(636, 100)">
-    <rect x="0" y="0" width="80" height="22" rx="4" fill="#f59e0b" fill-opacity="0.18" stroke="#fbbf24" stroke-opacity="0.7" />
-    <text x="40" y="15" text-anchor="middle" fill="#fde68a" font-size="10.2" font-weight="700" class="mono">1ST PLACE</text>
-    <text x="94" y="15" fill="#fffbeb" font-size="13" font-weight="700" class="sans">TomCTF</text>
-    <text x="540" y="15" text-anchor="end" fill="#b5a7a3" font-size="10.2" class="mono">OVERALL WINNER</text>
-    <rect x="0" y="27" width="540" height="4" rx="2" fill="#241316" />
-    <rect x="0" y="27" width="540" height="4" rx="2" fill="url(#goldBar)" />
-  </g>
-
-  <g transform="translate(636, 142)">
+  <g transform="translate(636, 118)">
     <rect x="0" y="0" width="80" height="22" rx="4" fill="#ea580c" fill-opacity="0.24" stroke="#fb923c" stroke-opacity="0.9" />
     <text x="40" y="15" text-anchor="middle" fill="#fed7aa" font-size="10.2" font-weight="700" class="mono">3RD PLACE</text>
     <text x="94" y="15" fill="#ffffff" font-size="13" font-weight="700" class="sans">OXCODE CTF (Naipunniya University)</text>
@@ -106,7 +97,7 @@
     <rect x="0" y="27" width="466" height="4" rx="2" fill="url(#saffronBar)" />
   </g>
 
-  <g transform="translate(636, 184)">
+  <g transform="translate(636, 170)">
     <rect x="0" y="0" width="80" height="22" rx="4" fill="#dc2626" fill-opacity="0.22" stroke="#ef4444" stroke-opacity="0.72" />
     <text x="40" y="15" text-anchor="middle" fill="#fecaca" font-size="10.2" font-weight="700" class="mono">RANK #195</text>
     <text x="94" y="15" fill="#fffbeb" font-size="13" font-weight="700" class="sans">Black Hat India 2026 Official CTF</text>
@@ -115,7 +106,7 @@
     <rect x="0" y="27" width="418" height="4" rx="2" fill="url(#vermilionBar)" />
   </g>
 
-  <g transform="translate(636, 226)">
+  <g transform="translate(636, 222)">
     <rect x="0" y="0" width="80" height="22" rx="4" fill="#241316" stroke="#f59e0b" stroke-opacity="0.35" />
     <text x="40" y="15" text-anchor="middle" fill="#fde68a" font-size="9.8" font-weight="700" class="mono">TOP 5 / FIN</text>
     <text x="94" y="15" fill="#e5d6cf" font-size="12" font-weight="600" class="sans">4th Dooms • 5th Axio '26 • Finalist Lun4R &amp; Null Origin</text>
