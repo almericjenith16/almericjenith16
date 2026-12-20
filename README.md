@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://almericjenith16.github.io/">
-    <img src="./assets/cyber-banner.svg" alt="Almeric Jenith I — Offensive Security, VAPT &amp; CTF Competitor | Black Hat India #195 | 3x CTF Podiums" width="100%" />
+    <img src="./assets/cyber-banner.svg" alt="Almeric Jenith I — Offensive Security, VAPT &amp; CTF Competitor | Black Hat India #195 | 2x CTF Podiums" width="100%" />
   </a>
 </div>
 
@@ -15,7 +15,7 @@
       <h3><code>ALMERIC JENITH I // OFFENSIVE SECURITY &amp; VAPT ANALYST</code></h3>
       <p>
         <strong>B.E. Electronics &amp; Communication Engineering (Expected 2028)</strong> at <em>Sri Shakthi Institute of Engineering and Technology</em> (CGPA: <strong>7.6</strong>).<br/>
-        Active <strong>Capture The Flag (CTF)</strong> competitor with <strong>1st Place finishes at Aura CTF &amp; TomCTF</strong>, <strong>3rd Place at OXCODE CTF (Naipunniya University)</strong>, and <strong>Black Hat India 2026 Official CTF (#195)</strong> — focused on <strong>VAPT, Penetration Testing, Web Exploitation, and Security Engineering</strong>.
+        Active <strong>Capture The Flag (CTF)</strong> competitor with <strong>1st Place at Aura CTF</strong>, <strong>3rd Place at OXCODE CTF (Naipunniya University)</strong>, and <strong>Black Hat India 2026 Official CTF (#195)</strong> — focused on <strong>VAPT, Penetration Testing, Web Exploitation, and Security Engineering</strong>.
       </p>
       <p>
         <a href="https://almericjenith16.github.io/"><img src="https://img.shields.io/badge/LIVE_PORTFOLIO-ALMERIC.SEC-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=090506&labelColor=090506" alt="Live Portfolio" /></a>
@@ -59,7 +59,6 @@
 | Rank | Competition / Credential | Venue &amp; Highlights |
 | :--- | :--- | :--- |
 | **`#01 · 1st Place`** | **Aura CTF (2026)** | **Mahendra College** — Won 1st Place &amp; awarded Cybersecurity Training Internship at *Alfrah Cognix Innovations, Bangalore* |
-| **`#01 · 1st Place`** | **TomCTF** | Secured overall 1st Place across multi-category security challenges |
 | **`#03 · 3rd Place`** | **OXCODE CTF** | **Naipunniya University** — Secured 3rd Place podium finish in competitive CTF challenges |
 | **`#195 · OFFICIAL`** | **Black Hat India 2026 Official CTF** | Team **BitBr34ker5** — Verified Participation (`CTF7-2026-3973`) |
 | **`#04 · Top 5`** | **Dooms CTF** | Top-5 leaderboard finish across multi-category security challenges |
