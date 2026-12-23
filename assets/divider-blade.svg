@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 32" width="1200" height="32" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="bladeLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0" />
+      <stop offset="22%" stop-color="#EF4444" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="78%" stop-color="#A855F7" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="daggerLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0" />
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="daggerRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <!-- Horizontal Blade Line -->
+  <rect x="20" y="15" width="1160" height="2" rx="1" fill="url(#bladeLine)" />
+  <!-- Sleek Double-Edged Center Blade Motif -->
+  <polygon points="480,16 588,11 588,21" fill="url(#daggerLeft)" />
+  <polygon points="720,16 612,11 612,21" fill="url(#daggerRight)" />
+  <!-- Crossguard & Ruby-Violet Gem Hilt -->
+  <polygon points="600,3 608,16 600,29 592,16" fill="#2A0515" stroke="#FB7185" stroke-width="1.6" />
+  <circle cx="600" cy="16" r="3.4" fill="#EF4444" stroke="#E9D5FF" stroke-width="1" />
+</svg>
