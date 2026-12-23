@@ -9,7 +9,7 @@
 <table align="center">
   <tr>
     <td align="center" width="185">
-      <img src="https://almericjenith16.github.io/profile.jpg" alt="Almeric Jenith I" width="145" />
+      <img src="./assets/profile.jpg" alt="Almeric Jenith I" width="155" />
     </td>
     <td>
       <h3><code>ALMERIC JENITH I // CYBERSECURITY &amp; CTF COMPETITOR</code></h3>
