@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://almericjenith16.github.io/">
-    <img src="./assets/cyber-banner.svg" alt="Almeric Jenith I — Offensive Security, VAPT &amp; CTF Competitor | Black Hat India #195 | 2x CTF Podiums" width="100%" />
+    <img src="./assets/hero-banner.svg" alt="Almeric Jenith I — Cybersecurity, GRC, VAPT &amp; IAM Interests | Black Hat India #195 | 2x CTF Podiums" width="100%" />
   </a>
 </div>
 
@@ -12,15 +12,15 @@
       <img src="https://almericjenith16.github.io/profile.jpg" alt="Almeric Jenith I" width="145" />
     </td>
     <td>
-      <h3><code>ALMERIC JENITH I // OFFENSIVE SECURITY &amp; VAPT ANALYST</code></h3>
+      <h3><code>ALMERIC JENITH I // CYBERSECURITY &amp; CTF COMPETITOR</code></h3>
       <p>
         <strong>B.E. Electronics &amp; Communication Engineering (Expected 2028)</strong> at <em>Sri Shakthi Institute of Engineering and Technology</em> (CGPA: <strong>7.6</strong>).<br/>
-        Active <strong>Capture The Flag (CTF)</strong> competitor with <strong>1st Place at Aura CTF</strong>, <strong>3rd Place at OXCODE CTF (Naipunniya University)</strong>, and <strong>Black Hat India 2026 Official CTF (#195)</strong> — focused on <strong>VAPT, Penetration Testing, Web Exploitation, and Security Engineering</strong>.
+        Active <strong>Capture The Flag (CTF)</strong> competitor with <strong>1st Place at Aura CTF</strong>, <strong>3rd Place at OXCODE CTF (Naipunniya University)</strong>, and <strong>Black Hat India 2026 Official CTF (#195)</strong> — building GRC, authentication, and security engineering tools.
       </p>
       <p>
-        <a href="https://almericjenith16.github.io/"><img src="https://img.shields.io/badge/LIVE_PORTFOLIO-ALMERIC.SEC-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=090506&labelColor=090506" alt="Live Portfolio" /></a>
-        <a href="https://www.linkedin.com/in/almeric-jenith-571120389"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-DC2626?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=090506" alt="LinkedIn" /></a>
-        <a href="mailto:almericjenith@gmail.com"><img src="https://img.shields.io/badge/COMMS-EMAIL-B91C1C?style=for-the-badge&logo=gmail&logoColor=white&labelColor=090506" alt="Email" /></a>
+        <a href="https://almericjenith16.github.io/"><img src="https://img.shields.io/badge/LIVE_PORTFOLIO-ALMERIC.SEC-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=190836" alt="Live Portfolio" /></a>
+        <a href="https://www.linkedin.com/in/almeric-jenith-571120389"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-EC4899?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=190836" alt="LinkedIn" /></a>
+        <a href="mailto:almericjenith@gmail.com"><img src="https://img.shields.io/badge/COMMS-EMAIL-F43F5E?style=for-the-badge&logo=gmail&logoColor=white&labelColor=190836" alt="Email" /></a>
       </p>
     </td>
   </tr>
@@ -28,37 +28,44 @@
 
 <br/>
 
+| Interested In |
+| :--- |
+| **GRC** (Governance, Risk &amp; Compliance) &bull; **VAPT** &bull; **IAM** (Identity &amp; Access Management) |
+
+<br/>
+
 <div align="center">
-  <img src="./assets/mission-dossier.svg" alt="Operator Dossier and Verified CTF Leaderboard" width="100%" />
+  <img src="./assets/profile-dossier.svg" alt="Profile Dossier and Verified CTF Leaderboard" width="100%" />
 </div>
 
 <p align="center">
-  <img src="./assets/divider-crimson.svg" alt="" width="100%" />
+  <img src="./assets/divider-violet.svg" alt="" width="100%" />
 </p>
 
-### `01 //` Offensive Security, VAPT Operations &amp; Creative Tech
+### `01 //` Focus Areas, Security Platforms &amp; Creative Tech
 
 <div align="center">
   <a href="https://almericjenith16.github.io/">
-    <img src="./assets/vapt-operations.svg" alt="VAPT Operations &amp; Creative Engineering Methodology" width="100%" />
+    <img src="./assets/focus-domains.svg" alt="Interested Domains: GRC, IAM, VAPT &amp; Security Engineering" width="100%" />
   </a>
 </div>
 
 <br/>
 
-- **VAPT &amp; Penetration Testing Training (Alfrah Cognix Innovations, Bangalore):** Awarded via 1st Place at Aura CTF (Mahendra College) — practicing active reconnaissance (`Nmap`), web traffic interception (`Burp Suite`), exploitation workflows (`Metasploit`), and packet forensics (`Wireshark`).
-- **[StarkEarth (3D Gesture Interface)](https://github.com/almericjenith16/StarkEarth):** Holographic golden-particle 3D Earth in TypeScript controlled in real time by hand gestures.
-- **OpenCV &amp; MediaPipe Computer Vision Suite:** [AirDraw](https://github.com/almericjenith16/AirDraw), [Gesture_Controller](https://github.com/almericjenith16/Gesture_Controller), and [volume](https://github.com/almericjenith16/volume).
+- **[GRC360](https://github.com/almericjenith16/grc360):** AI-Powered Enterprise Governance, Risk &amp; Compliance Management System built with React, TypeScript, FastAPI, and PostgreSQL/SQLAlchemy.
+- **[PhantomGuard](https://github.com/almericjenith16/PhantomGuard) &amp; [INVESTIGATOR X](https://github.com/almericjenith16/investigator-x):** CyberSentinel AI autonomous defense platform and local-first multi-agent digital investigation platform.
+- **[StarkEarth (3D Gesture Interface)](https://github.com/almericjenith16/StarkEarth):** Holographic golden-particle 3D Earth in TypeScript controlled in real time by hand gestures, alongside OpenCV/MediaPipe projects ([AirDraw](https://github.com/almericjenith16/AirDraw), [Gesture_Controller](https://github.com/almericjenith16/Gesture_Controller), and [volume](https://github.com/almericjenith16/volume)).
+- **Cybersecurity Training Award (Alfrah Cognix Innovations, Bangalore):** Awarded via 1st Place at Aura CTF (Mahendra College) — covering network inspection (`Nmap`, `Wireshark`), HTTP traffic analysis (`Burp Suite`), and security fundamentals.
 
 <p align="center">
-  <img src="./assets/divider-crimson.svg" alt="" width="100%" />
+  <img src="./assets/divider-violet.svg" alt="" width="100%" />
 </p>
 
 ### `02 //` Capture The Flag (CTF) &amp; Leadership Records
 
 | Rank | Competition / Credential | Venue &amp; Highlights |
 | :--- | :--- | :--- |
-| **`#01 · 1st Place`** | **Aura CTF (2026)** | **Mahendra College** — Won 1st Place &amp; awarded Cybersecurity Training Internship at *Alfrah Cognix Innovations, Bangalore* |
+| **`#01 · 1st Place`** | **Aura CTF (2026)** | **Mahendra College** — Won 1st Place &amp; awarded Cybersecurity Training at *Alfrah Cognix Innovations, Bangalore* |
 | **`#03 · 3rd Place`** | **OXCODE CTF** | **Naipunniya University** — Secured 3rd Place podium finish in competitive CTF challenges |
 | **`#195 · OFFICIAL`** | **Black Hat India 2026 Official CTF** | Team **BitBr34ker5** — Verified Participation (`CTF7-2026-3973`) |
 | **`#04 · Top 5`** | **Dooms CTF** | Top-5 leaderboard finish across multi-category security challenges |
@@ -69,47 +76,47 @@
 | **`CREDENTIAL`** | **NCC 'C' Certificate** | National Cadet Corps Leadership &amp; Discipline |
 
 <p align="center">
-  <img src="./assets/divider-crimson.svg" alt="" width="100%" />
+  <img src="./assets/divider-violet.svg" alt="" width="100%" />
 </p>
 
-### `03 //` Offensive Arsenal &amp; Tech Stack
+### `03 //` Technical Stack &amp; Security Tooling
 
-**Recon, VAPT &amp; Exploitation Tools**
+**Security, Monitoring &amp; Infrastructure**
 <p>
-  <img src="https://img.shields.io/badge/Burp_Suite-090506?style=for-the-badge&logo=burpsuite&logoColor=F59E0B" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/Metasploit-VAPT-DC2626?style=for-the-badge&labelColor=090506" alt="Metasploit" />
-  <img src="https://img.shields.io/badge/Nmap-RECON-F59E0B?style=for-the-badge&labelColor=090506" alt="Nmap" />
-  <img src="https://img.shields.io/badge/Wireshark-090506?style=for-the-badge&logo=wireshark&logoColor=F59E0B" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Kali_Linux-090506?style=for-the-badge&logo=kalilinux&logoColor=EF4444" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Docker-090506?style=for-the-badge&logo=docker&logoColor=F59E0B" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-090506?style=for-the-badge&logo=git&logoColor=EF4444" alt="Git" />
+  <img src="https://img.shields.io/badge/Burp_Suite-190836?style=for-the-badge&logo=burpsuite&logoColor=F43F5E" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Wireshark-190836?style=for-the-badge&logo=wireshark&logoColor=C084FC" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Nmap-NETWORK-8B5CF6?style=for-the-badge&labelColor=190836" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Wazuh-SIEM-EC4899?style=for-the-badge&labelColor=190836" alt="Wazuh" />
+  <img src="https://img.shields.io/badge/Kali_Linux-190836?style=for-the-badge&logo=kalilinux&logoColor=E879F9" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/Docker-190836?style=for-the-badge&logo=docker&logoColor=A855F7" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-190836?style=for-the-badge&logo=git&logoColor=F43F5E" alt="Git" />
 </p>
 
 **Languages, Frameworks &amp; Vision**
 <p>
-  <img src="https://img.shields.io/badge/Python-090506?style=for-the-badge&logo=python&logoColor=F59E0B" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-090506?style=for-the-badge&logo=typescript&logoColor=F59E0B" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Java-090506?style=for-the-badge&logo=openjdk&logoColor=EF4444" alt="Java" />
-  <img src="https://img.shields.io/badge/Flask-090506?style=for-the-badge&logo=flask&logoColor=F59E0B" alt="Flask" />
-  <img src="https://img.shields.io/badge/FastAPI-090506?style=for-the-badge&logo=fastapi&logoColor=F59E0B" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/React-090506?style=for-the-badge&logo=react&logoColor=EF4444" alt="React" />
-  <img src="https://img.shields.io/badge/OpenCV-090506?style=for-the-badge&logo=opencv&logoColor=F59E0B" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/Python-190836?style=for-the-badge&logo=python&logoColor=C084FC" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-190836?style=for-the-badge&logo=typescript&logoColor=E879F9" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Java-190836?style=for-the-badge&logo=openjdk&logoColor=F43F5E" alt="Java" />
+  <img src="https://img.shields.io/badge/FastAPI-190836?style=for-the-badge&logo=fastapi&logoColor=EC4899" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Flask-190836?style=for-the-badge&logo=flask&logoColor=C084FC" alt="Flask" />
+  <img src="https://img.shields.io/badge/React-190836?style=for-the-badge&logo=react&logoColor=F43F5E" alt="React" />
+  <img src="https://img.shields.io/badge/PostgreSQL-190836?style=for-the-badge&logo=postgresql&logoColor=A855F7" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/OpenCV-190836?style=for-the-badge&logo=opencv&logoColor=EC4899" alt="OpenCV" />
 </p>
-
-**Core Domains:** `Penetration Testing` &bull; `Vulnerability Assessment (VAPT)` &bull; `Web App Exploitation` &bull; `Network Reconnaissance` &bull; `Auth &amp; Session Auditing` &bull; `GRC &amp; Risk Assessment` &bull; `CTF Problem Solving`
 
 <p align="center">
-  <img src="./assets/divider-crimson.svg" alt="" width="100%" />
+  <img src="./assets/divider-violet.svg" alt="" width="100%" />
 </p>
 
-### `04 //` Open-Source Security Tools &amp; Engineering (10+ Repositories)
+### `04 //` Security, IAM &amp; Engineering Repositories
 
-#### Network Reconnaissance &amp; Auditing
-- **[Mini Port Scanner](https://github.com/almericjenith16/mini-port-scanner)** — Python TCP port scanner using `socket.connect_ex` to enumerate open ports and exposed network surfaces.
-- **[Phishing URL Detector](https://github.com/almericjenith16/phishing-url-detector)** — Heuristic URL analyzer flagging insecure HTTP schemes, embedded `@` symbols, excessive hyphens, and phishing keywords.
-- **[Log Audit &amp; Brute-Force Analyzer](https://github.com/almericjenith16/log-intrusion-detector)** — Parses authentication logs to audit login sessions and flag credential-stuffing bursts (3+ failures within 60s).
+#### GRC, Cyber Defense &amp; SOC Platforms
+- **[GRC360](https://github.com/almericjenith16/grc360)** — AI-powered enterprise Governance, Risk &amp; Compliance management platform built with React, TypeScript, FastAPI, and PostgreSQL/SQLAlchemy.
+- **[PhantomGuard](https://github.com/almericjenith16/PhantomGuard)** — CyberSentinel AI autonomous cyber defense platform.
+- **[INVESTIGATOR X](https://github.com/almericjenith16/investigator-x)** — Local-first multi-agent AI digital investigation &amp; intelligence platform.
+- **[SOC Lab (Windows)](https://github.com/almericjenith16/soc-lab)** — Windows-based SOC lab setup featuring Wazuh, Sysmon, Event Viewer, PowerShell, Atomic Red Team, Wireshark, and CrowdSec.
 
-#### Authentication &amp; Cryptography Engineering
+#### Authentication, Identity (IAM) &amp; Cryptography Tools
 - **[Secure Login Web Application](https://github.com/almericjenith16/secure-login-web)** — Flask login service hashing credentials with SHA-256 instead of storing plaintext passwords.
 - **[OTP Authentication System](https://github.com/almericjenith16/otp-authentication-system)** — Time-bound 6-digit OTP generator and verifier with a 30-second expiration window.
 - **[Login Attempt Limiter](https://github.com/almericjenith16/login-attempt-limiter)** — Enforces a 3-attempt threshold and locks accounts automatically on repeated invalid login attempts.
@@ -117,31 +124,36 @@
 - **[File Encryption &amp; Decryption Tool](https://github.com/almericjenith16/file-encryption-tool)** — CLI text encryption/decryption utility using a numeric shift key.
 - **[Password Strength Checker](https://github.com/almericjenith16/password-security-checker)** &amp; **[GUI Password Checker](https://github.com/almericjenith16/gui-password-checker)** — CLI and Tkinter GUI auditors evaluating length, case, digits, and special characters.
 
+#### Network &amp; Log Analysis Tools
+- **[Mini Port Scanner](https://github.com/almericjenith16/mini-port-scanner)** — Python TCP port scanner using `socket.connect_ex` to enumerate open ports and exposed network services.
+- **[Phishing URL Detector](https://github.com/almericjenith16/phishing-url-detector)** — Heuristic URL analyzer flagging insecure HTTP schemes, embedded `@` symbols, excessive hyphens, and phishing keywords.
+- **[Log Audit &amp; Brute-Force Analyzer](https://github.com/almericjenith16/log-intrusion-detector)** — Parses authentication logs to audit login sessions and flag credential-stuffing bursts (3+ failures within 60s).
+
 <p align="center">
-  <img src="./assets/divider-crimson.svg" alt="" width="100%" />
+  <img src="./assets/divider-violet.svg" alt="" width="100%" />
 </p>
 
 ### `05 //` Training, Certifications &amp; Education
 
-- **VAPT &amp; Cybersecurity Training Internship (2026)** — *Alfrah Cognix Innovations, Bangalore* (Awarded via 1st Place at Aura CTF, Mahendra College)
+- **Cybersecurity Training Award (2026)** — *Alfrah Cognix Innovations, Bangalore* (Awarded via 1st Place at Aura CTF, Mahendra College)
 - **Certifications:** Black Hat India 2026 Official CTF (`CTF7-2026-3973`) &bull; Java Programming Completion Certificate (*CSC Academy*) &bull; NCC 'C' Certificate (*National Cadet Corps*)
 - **B.E. Electronics &amp; Communication Engineering** — *Sri Shakthi Institute of Engineering and Technology, Coimbatore* (Expected 2028 &bull; CGPA: **7.6**)
 - **HSC (State Board)** — *SSM Lakshmi Ammal Hr. Sec. School* (**86%**) &bull; **SSLC** (**78%**)
 
 <p align="center">
-  <img src="./assets/divider-crimson.svg" alt="" width="100%" />
+  <img src="./assets/divider-violet.svg" alt="" width="100%" />
 </p>
 
 ### `06 //` GitHub Activity &amp; Streak
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=almericjenith16&background=070405&border=DC2626&stroke=240B0E&ring=F59E0B&fire=EF4444&currStreakNum=FEF3C7&sideNums=F8FAFC&currStreakLabel=F59E0B&sideLabels=E5E7EB&dates=9CA3AF&border_radius=8" alt="Almeric Jenith GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=almericjenith16&background=190836&border=A855F7&stroke=3B136E&ring=F43F5E&fire=EC4899&currStreakNum=FFFFFF&sideNums=F3E8FF&currStreakLabel=E879F9&sideLabels=E9D5FF&dates=DDD6FE&border_radius=12" alt="Almeric Jenith GitHub Streak" />
 </div>
 
 <br/>
 
 <div align="center">
   <a href="https://almericjenith16.github.io/">
-    <img src="./assets/footer-cyber.svg" alt="END TRANSMISSION — ALMERIC.SEC" width="100%" />
+    <img src="./assets/footer-violet.svg" alt="ALMERIC JENITH I — ALMERIC.SEC" width="100%" />
   </a>
 </div>

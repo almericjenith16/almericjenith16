@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 284" width="1200" height="284" role="img" aria-label="Profile Dossier and Verified CTF Podium Records">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#190836" />
+      <stop offset="50%" stop-color="#2B0E54" />
+      <stop offset="100%" stop-color="#390C44" />
+    </linearGradient>
+    <radialGradient id="cardAuroraL" cx="15%" cy="85%" r="65%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#190836" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cardAuroraR" cx="88%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.36" />
+      <stop offset="100%" stop-color="#390C44" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="cardHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2B0E5C" />
+      <stop offset="100%" stop-color="#4A0F4D" />
+    </linearGradient>
+    <linearGradient id="cardStrokeL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.78" />
+    </linearGradient>
+    <linearGradient id="cardStrokeR" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0.88" />
+    </linearGradient>
+    <linearGradient id="bar1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#E879F9" />
+    </linearGradient>
+    <linearGradient id="bar2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D946EF" />
+      <stop offset="100%" stop-color="#FB7185" />
+    </linearGradient>
+    <linearGradient id="bar3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E11D48" />
+      <stop offset="100%" stop-color="#F43F5E" />
+    </linearGradient>
+    <pattern id="cardMesh" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 12 0 L 24 12 L 12 24 L 0 12 Z" fill="none" stroke="#C084FC" stroke-opacity="0.14" stroke-width="0.95" />
+      <circle cx="12" cy="12" r="1" fill="#FDA4AF" fill-opacity="0.16" />
+    </pattern>
+    <pattern id="cardDots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="0.85" fill="#E9D5FF" fill-opacity="0.13" />
+    </pattern>
+    <filter id="softGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" stitchTiles="stitch" result="n" />
+      <feColorMatrix type="saturate" values="0.25" in="n" result="t" />
+      <feComponentTransfer in="t" result="a">
+        <feFuncA type="linear" slope="0.055" />
+      </feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="a" mode="screen" />
+    </filter>
+    <clipPath id="leftClip">
+      <rect x="1" y="1" width="585" height="282" rx="14" />
+    </clipPath>
+    <clipPath id="rightClip">
+      <rect x="614" y="1" width="585" height="282" rx="14" />
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Left Panel: Profile Dossier -->
+  <g clip-path="url(#leftClip)">
+    <g filter="url(#softGrain)">
+      <rect x="1" y="1" width="585" height="282" fill="url(#cardBg)" />
+      <rect x="1" y="1" width="585" height="282" fill="url(#cardAuroraL)" />
+      <rect x="1" y="1" width="585" height="282" fill="url(#cardAuroraR)" />
+      <rect x="1" y="1" width="585" height="282" fill="url(#cardMesh)" />
+      <rect x="1" y="1" width="585" height="282" fill="url(#cardDots)" />
+    </g>
+    <rect x="1" y="1" width="585" height="40" fill="url(#cardHeader)" fill-opacity="0.92" />
+    <rect x="1" y="40" width="585" height="1.5" fill="url(#bar1)" opacity="0.7" />
+    <circle cx="22" cy="21" r="4.5" fill="#F43F5E" />
+    <circle cx="38" cy="21" r="4.5" fill="#EC4899" />
+    <circle cx="54" cy="21" r="4.5" fill="#A855F7" />
+    <text x="74" y="25" fill="#FFFFFF" font-size="11.5" font-weight="700" letter-spacing="1.8" class="mono">PROFILE_DOSSIER.YAML</text>
+  </g>
+  <rect x="1" y="1" width="585" height="282" rx="14" fill="none" stroke="url(#cardStrokeL)" stroke-width="1.8" />
+
+  <g transform="translate(24, 72)" class="mono" font-size="12.2">
+    <text x="0" y="0" fill="#F0ABFC" font-weight="700">interested_in :</text>
+    <text x="128" y="0" fill="#FFFFFF" font-weight="700">GRC  •  VAPT  •  IAM</text>
+
+    <text x="0" y="30" fill="#C084FC" font-weight="700">focus_domains :</text>
+    <text x="128" y="30" fill="#F3E8FF">Governance, Risk, Compliance &amp; Identity</text>
+
+    <text x="0" y="60" fill="#C084FC" font-weight="700">key_platforms :</text>
+    <text x="128" y="60" fill="#F3E8FF">GRC360 • PhantomGuard • Investigator-X</text>
+
+    <text x="0" y="90" fill="#C084FC" font-weight="700">creative_tech :</text>
+    <text x="128" y="90" fill="#F3E8FF">StarkEarth (3D Gesture) + OpenCV Suite</text>
+
+    <text x="0" y="120" fill="#FB7185" font-weight="700">ctf_training  :</text>
+    <text x="128" y="120" fill="#FFE4E6">Alfrah Cognix Innovations, Bangalore (2026)</text>
+
+    <text x="0" y="150" fill="#C084FC" font-weight="700">education     :</text>
+    <text x="128" y="150" fill="#F3E8FF">B.E. ECE (2028) • Sri Shakthi Inst. (7.6)</text>
+
+    <text x="0" y="180" fill="#FB7185" font-weight="700">cert_id       :</text>
+    <text x="128" y="180" fill="#E9D5FF">Black Hat India '26 CTF (CTF7-2026-3973)</text>
+  </g>
+
+  <!-- Right Panel: CTF Leaderboard -->
+  <g clip-path="url(#rightClip)">
+    <g filter="url(#softGrain)">
+      <rect x="614" y="1" width="585" height="282" fill="url(#cardBg)" />
+      <rect x="614" y="1" width="585" height="282" fill="url(#cardAuroraL)" />
+      <rect x="614" y="1" width="585" height="282" fill="url(#cardAuroraR)" />
+      <rect x="614" y="1" width="585" height="282" fill="url(#cardMesh)" />
+      <rect x="614" y="1" width="585" height="282" fill="url(#cardDots)" />
+    </g>
+    <rect x="614" y="1" width="585" height="40" fill="url(#cardHeader)" fill-opacity="0.92" />
+    <rect x="614" y="40" width="585" height="1.5" fill="url(#bar2)" opacity="0.75" />
+    <text x="636" y="25" fill="#FFFFFF" font-size="11.5" font-weight="700" letter-spacing="1.8" class="mono">CTF_LEADERBOARD // VERIFIED PLACEMENTS</text>
+  </g>
+  <rect x="614" y="1" width="585" height="282" rx="14" fill="none" stroke="url(#cardStrokeR)" stroke-width="1.8" />
+
+  <g transform="translate(636, 70)">
+    <rect x="0" y="0" width="84" height="23" rx="6" fill="#7C3AED" fill-opacity="0.45" stroke="#C084FC" />
+    <text x="42" y="15.5" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="700" class="mono">1ST PLACE</text>
+    <text x="96" y="15.5" fill="#FFFFFF" font-size="13.2" font-weight="700" class="sans">Aura CTF (Mahendra College)</text>
+    <text x="540" y="15.5" text-anchor="end" fill="#E9D5FF" font-size="10" font-weight="700" class="mono">TRAINING AWARD</text>
+    <rect x="0" y="29" width="540" height="5" rx="2.5" fill="#32135E" />
+    <rect x="0" y="29" width="540" height="5" rx="2.5" fill="url(#bar1)" />
+  </g>
+
+  <g transform="translate(636, 124)">
+    <rect x="0" y="0" width="84" height="23" rx="6" fill="#DB2777" fill-opacity="0.42" stroke="#F472B6" />
+    <text x="42" y="15.5" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="700" class="mono">3RD PLACE</text>
+    <text x="96" y="15.5" fill="#FFFFFF" font-size="13.2" font-weight="700" class="sans">OXCODE CTF (Naipunniya University)</text>
+    <text x="540" y="15.5" text-anchor="end" fill="#F9A8D4" font-size="10" font-weight="700" class="mono">PODIUM FINISH</text>
+    <rect x="0" y="29" width="540" height="5" rx="2.5" fill="#32135E" />
+    <rect x="0" y="29" width="468" height="5" rx="2.5" fill="url(#bar2)" />
+  </g>
+
+  <g transform="translate(636, 178)">
+    <rect x="0" y="0" width="84" height="23" rx="6" fill="#E11D48" fill-opacity="0.44" stroke="#FB7185" />
+    <text x="42" y="15.5" text-anchor="middle" fill="#FFFFFF" font-size="10.2" font-weight="700" class="mono">RANK #195</text>
+    <text x="96" y="15.5" fill="#FFFFFF" font-size="13.2" font-weight="700" class="sans">Black Hat India 2026 Official CTF</text>
+    <text x="540" y="15.5" text-anchor="end" fill="#FDA4AF" font-size="10" font-weight="700" class="mono">TEAM BITBR34KER5</text>
+    <rect x="0" y="29" width="540" height="5" rx="2.5" fill="#32135E" />
+    <rect x="0" y="29" width="420" height="5" rx="2.5" fill="url(#bar3)" />
+  </g>
+
+  <g transform="translate(636, 232)">
+    <rect x="0" y="0" width="84" height="23" rx="6" fill="#4C1D95" fill-opacity="0.7" stroke="#A855F7" />
+    <text x="42" y="15.5" text-anchor="middle" fill="#F3E8FF" font-size="9.8" font-weight="700" class="mono">TOP 5 / FIN</text>
+    <text x="96" y="15.5" fill="#F3E8FF" font-size="12.2" font-weight="600" class="sans">4th Dooms • 5th Axio '26 • Finalist Lun4R &amp; Null Origin</text>
+  </g>
+</svg>
